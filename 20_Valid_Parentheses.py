@@ -1,0 +1,13 @@
+# 20. Valid Parentheses
+# class Solution:
+#     def isValid(self, s: str) -> bool:
+#         stack = []
+#         matching = {')': '(', '}': '{', ']': '['}  
+#         for char in s:
+#             if char in matching:
+#                 top_element = stack.pop() if stack else '#'
+#                 if matching[char] != top_element:
+#                    return False
+#             else:
+#                 stack.append(char)
+#         return len(stack) == 0
